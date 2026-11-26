@@ -16,6 +16,8 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1918" height="1136" alt="image" src="https://github.com/user-attachments/assets/726573f9-6b4c-4943-b4fa-b85a00d0a5c4" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -112,9 +114,26 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="1907" height="1138" alt="image" src="https://github.com/user-attachments/assets/9804eebd-4926-4d76-81b5-4e331f6b71f2" />
+<img width="1902" height="1141" alt="image" src="https://github.com/user-attachments/assets/37f60eec-e67c-4757-aef6-508b2218b63f" />
+
 •	show ip route on R1 and R2<br>
+<img width="1912" height="1141" alt="image" src="https://github.com/user-attachments/assets/86f3a50c-a416-44ff-9106-fdb991dd6edc" />
+
+<img width="1915" height="1135" alt="image" src="https://github.com/user-attachments/assets/064d8c38-cb93-44ca-a4a4-b15de7119648" />
+
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+<img width="1918" height="1138" alt="image" src="https://github.com/user-attachments/assets/095f9706-c7c3-4421-84cd-fce2c8da6ff9" />
+
+<img width="1917" height="1141" alt="image" src="https://github.com/user-attachments/assets/d6612888-32dd-4cf4-bded-4076fcae721f" />
+
+
 •	Interface up messages after no shutdown on each link <br>
+<img width="1901" height="1136" alt="image" src="https://github.com/user-attachments/assets/779bbe46-6d2e-4ba9-a382-21cd333a832e" />
+
+<img width="1917" height="1137" alt="image" src="https://github.com/user-attachments/assets/a173c032-764f-48c6-877b-c24cecdae497" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
